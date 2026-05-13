@@ -1,0 +1,66 @@
+name: finvault
+description: "FinVault - Your finances, locked down. A secure offline expense tracker."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_bloc: ^9.1.0
+  equatable: ^2.0.7
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Database (Offline-first)
+  drift: ^2.25.0
+  sqlite3_flutter_libs: ^0.5.34
+
+  # Security
+  local_auth: ^2.3.0
+  flutter_secure_storage: ^9.2.4
+  crypto: ^3.0.6
+
+  # UI & Charts
+  fl_chart: ^0.70.2
+  table_calendar: ^3.2.0
+  google_fonts: ^6.2.1
+
+  # PDF & Export
+  pdf: ^3.11.4
+  printing: ^5.14.2
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+
+  # Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  file_picker: ^8.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.25.0
+  build_runner: ^2.4.15
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/fonts/
